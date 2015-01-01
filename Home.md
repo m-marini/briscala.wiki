@@ -32,7 +32,7 @@ Abbiamo quindi 4 possibili sequenze:
 
 ## Giocatore di prima mano che vince la mano
 ```
-player 1          player 2              player 1              player 2
+player            opposite              player                opposite
 s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2) --> a(t+2) --> s(t+3)
 ```
 
@@ -44,7 +44,7 @@ Le funzioni valutate sono `V(s(t+1))` e `V(s(t+3))`
 
 ## Giocatore di prima mano che perde la mano
 ```
-player 1          player 2              player 2              player 1
+player            opposite              opposite              player
 s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2) --> a(t+2) --> s(t+3)
 ```
 
@@ -56,7 +56,7 @@ Le funzioni valutate sono `V(s(t+1))` e `Q(s(t+3),a')`
 
 ## Giocatore di seconda mano che vince la mano
 ```
-player 2              player 1          player 1              player 2
+opposite              player            player                opposite
 s(t-1) --> a(t-1) --> s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2)
 ```
 
@@ -67,7 +67,7 @@ Le funzioni valutate sono `Q(s(t), a(t))` e `V(s(t+2))`
 
 ## Giocatore di seconda mano che perde la mano
 ```
-player 2              player 1          player 2              player 1
+opposite              player            opposite              player
 s(t-1) --> a(t-1) --> s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2)
 ```
 
