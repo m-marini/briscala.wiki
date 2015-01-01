@@ -16,7 +16,7 @@ lo stato delle singole carte e quindi l'evoluzione del gioco.
 Nella valutazione però delle  strategie queste informazioni non sono disponibili ai giocatori che possono
 conoscere solo le proprie carte, la carta di briscola e le carte già giocate e quella giocata dall'avversario nel caso sia alla mano di risposta.
 
-Per il giocatore che ha la mano di apertura `s(i), i = 2, 4, 6, 8, ...` lo stato di gioco successivo è
+Per il giocatore che ha la mano di apertura `s(i), i = 1, 3, 4, 5, ...` lo stato di gioco successivo è
 completamente determinato per il fatto che l'unico cambiamento è quello di avere due carte e una carta
 in tavola.  
 In questo caso è utile usare gli after-state `s(i+1)` per determinare la strategia di gioco.
@@ -28,8 +28,23 @@ determinate dal numero di carte nel mazzo più le carte dell'avversario.
 Nel caso invece di giocatore di seconda mano lo stato di gioco successivo è determinato dalla carta pescata dal mazzo anche qui con n possibilità. Lo stato di gioco ancora della propria mano successivo
 può essere `s(i+1)` se vince la mano o `s(i+2)` se perde la mano.
 
+Abbiamo quindi 4 possibili sequenze:
 
-### TD Learning
+## Giocatore di prima mano che vince la mano
+```
+_s(i)_ --> a(i) --> s(i+1) --> a(i+1) --> _s(i+1)_
+
+```
+
+## Giocatore di prima mano che perde la mano
+```
+s(i + 1) --> s(i + 3)
+```
+
+## Giocatore di seconda mano che vince la mano
+## Giocatore di seconda mano che perde la mano
+
+## TD Learning
 
 
 
