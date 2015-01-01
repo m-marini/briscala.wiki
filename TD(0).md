@@ -12,4 +12,30 @@ d V(s) = alpha * (R - V(s))
 d Q(s,a) = alpha * (R - Q(s,a))
 ```
 
-Nei casi specifici vedi [[MDP|MDP]] abbiamo i seguenti casi:
+Dove `R` e il ritorno aspetto alla fine dell'episodio (ricordiamo che il ritorno non è scontato ed è pari a uno se la partita viene vinta).
+
+Nei caso della [[briscola|MDP]] abbiamo le due situazioni:
+
+## Giocatore di prima mano
+
+```
+player            opposite
+s(t) --> a(t) --> s(t+1)
+```
+
+Apprendimento
+```
+d V(s(t+1)) = alpha * (R - V(s(t+1)) )
+```
+
+Giocatore di seconda mano
+
+```
+opposite              player
+s(t-1) --> a(t-1) --> s(t) --> a(t)
+```
+
+Apprendimento
+```
+d Q(s(t), a(t)) = alpha * (R - Q(s(t), A(t)) )
+```
