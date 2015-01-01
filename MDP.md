@@ -78,15 +78,3 @@ Il giocatore 1 sceglie l'azione `a(t)` che porta allo stato `s(t+1)` con
 `Q(s(t),a(t))  = max Q(s,a')`
 
 Le funzioni valutate sono `Q(s(t), a(t))` e `Q(s(t+2), a')`
-
-
-## TD Learning
-
-
-
->***
->Nota:
->
->Con la rete neurale selezionate applicare gli algoritmi di TD-learning (Sarsa - Q-Learning)
->per migliorare l'efficacia della rete.
->***
