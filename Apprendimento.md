@@ -9,8 +9,7 @@ Il ciclo di apprendimento consiste nella generazione di partite applicando una s
 Se lo stato `s(t+1)` è uno stato finale allora si ripete con un'altra partita.
 
 La strategia `PI` e formata dalle funzioni `V(s)`, `Q(s, a)`, dai vettori di eleggibilità
-`Ev` ed `Eq`.
-
+`Ev` ed `Eq`.  
 Ignoriamo gli stati dove c'è una sola possibile azione, sono gli stati dell'ultima mano.
 
 
