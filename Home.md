@@ -39,14 +39,20 @@ s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2) --> a(t+2) --> s(t+3)
 Il giocatore 1 sceglie l'azione `a(t)` che porta allo stato `s(t+1)` con
 `V(s(t+1)) = max V(s')`
 
+Le funzioni valutate sono `V(s(t+1))` e `V(s(t+3))`
+
+
 ## Giocatore di prima mano che perde la mano
 ```
 player 1          player 2              player 2              player 1
-s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+1) --> a(t+1) --> s(t+2)
+s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2) --> a(t+2) --> s(t+3)
 ```
 
 Il giocatore 1 sceglie l'azione `a(t)` che porta allo stato `s(t+1)` con
 `V(s(t+1)) = max V(s')`
+
+Le funzioni valutate sono `V(s(t+1))` e `Q(s(t+3),a')`
+
 
 ## Giocatore di seconda mano che vince la mano
 ```
@@ -57,6 +63,8 @@ s(t-1) --> a(t-1) --> s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2)
 Il giocatore 1 sceglie l'azione `a(t)` che porta allo stato `s(t+1)` con
 `Q(s(t),a(t))  = max Q(s,a')`
 
+Le funzioni valutate sono `Q(s(t), a(t))` e `V(s(t+2))`
+
 ## Giocatore di seconda mano che perde la mano
 ```
 player 2              player 1          player 2              player 1
@@ -65,6 +73,8 @@ s(t-1) --> a(t-1) --> s(t) --> a(t) --> s(t+1) --> a(t+1) --> s(t+2)
 
 Il giocatore 1 sceglie l'azione `a(t)` che porta allo stato `s(t+1)` con
 `Q(s(t),a(t))  = max Q(s,a')`
+
+Le funzioni valutate sono `Q(s(t), a(t))` e `Q(s(t+2), a')`
 
 
 ## TD Learning
