@@ -1,9 +1,36 @@
+# Briscola MDP
+
+Descriviamo il processo MDP del gioco della briscola.  
+Si inizia dallo stato `s(1)` mano al giocatore 1 che gioca `a(1)` portando il gioco allo stato `s(2)`.  
+Il giocatore 2 quindi risponde con l'azione `a(2)` portando il gioco allo stato `s(3)`.
+
+Il giocatore che ha la mano nello stato `s(3)` dipende dalle azioni `(a(1), a(2))`.  
+
+La sequenza si ripete fino alla fine del gioco.  
+Notiamo che le ultime nelle ultime due mani i giocatori sono rimasti con una sola carta e quindi
+hanno solo una possibile scelta e il risultato del gioco è ormai determinato.
+
+## Rappresentazione dello stato secondo i giocatori
+
+Gli stati del gioco `s(i)` qui descritti sono ben determinati in quanto rappresentano esattamente
+lo stato delle singole carte e quindi l'evoluzione del gioco.
+Nella valutazione però delle  strategie queste informazioni non sono disponibili ai giocatori che possono
+conoscere solo le proprie carte, la carta di briscola e le carte già giocate e quella giocata dall'avversario nel caso sia alla mano di risposta.
+
+Per il giocatore che ha la mano di apertura `s(i), i = 2, 4, 6, 8, ...` lo stato di gioco successivo è
+completamente determinato per il fatto che l'unico cambiamento è quello di avere due carte e una carta
+in tavola.  
+In questo caso è utile usare gli after-state `s(i+1)` per determinare la strategia di gioco.
+Lo stato di gioco successivo ancora della propria mano può essere `s(i+2)` se vince la mano o `s(i+3)`
+se perde la mano.
+Gli stati di gioco sono determinati dalla carta pescata da mazzo e quindi possono esserci n combinazioni
+determinate dal numero di carte nel mazzo più le carte dell'avversario.
+
+Nel caso invece di giocatore di seconda mano lo stato di gioco successivo è determinato dalla carta pescata dal mazzo anche qui con n possibilità. Lo stato di gioco ancora della propria mano successivo
+può essere `s(i+1)` se vince la mano o `s(i+2)` se perde la mano.
+
+
 ### TD Learning
-
-
-Descriviamo il processo MDP del gioco della briscola.
-
-gn
 
 
 
@@ -11,5 +38,5 @@ gn
 >Nota:
 >
 >Con la rete neurale selezionate applicare gli algoritmi di TD-learning (Sarsa - Q-Learning)
->per miglirare l'efficacia della rete.
+>per migliorare l'efficacia della rete.
 >***
