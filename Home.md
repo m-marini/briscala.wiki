@@ -2,11 +2,10 @@
 
 Descriviamo il processo MDP del gioco della briscola.  
 Si inizia dallo stato `s(1)` mano al giocatore 1 che gioca `a(1)` portando il gioco allo stato `s(2)`.  
-Il giocatore 2 quindi risponde con l'azione `a(2)` portando il gioco allo stato `s(3)`.
-
+Il giocatore 2 quindi risponde con l'azione `a(2)` portando il gioco allo stato `s(3)`.  
 Il giocatore che ha la mano nello stato `s(3)` dipende dalle azioni `(a(1), a(2))`.  
+La sequenza si ripete fino alla fine del gioco.
 
-La sequenza si ripete fino alla fine del gioco.  
 Notiamo che le ultime nelle ultime due mani i giocatori sono rimasti con una sola carta e quindi
 hanno solo una possibile scelta e il risultato del gioco è ormai determinato.
 
