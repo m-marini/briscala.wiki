@@ -17,7 +17,8 @@ hanno solo una possibile scelta e il risultato del gioco è ormai determinato.
 Gli stati del gioco `s(t)` qui descritti sono ben determinati in quanto rappresentano esattamente
 lo stato delle singole carte e quindi l'evoluzione del gioco.
 Nella valutazione però delle  strategie queste informazioni non sono disponibili ai giocatori che possono
-conoscere solo le proprie carte, la carta di briscola, le carte già giocate e quella giocata dall'avversario nel caso di risposta alla giocata avversaria.
+conoscere solo le proprie carte, la carta di briscola, le carte già giocate e quella giocata dall'avversario
+nel caso di risposta alla giocata avversaria.
 
 Per il giocatore che ha la mano di apertura `s(t), i = 1, 3, 4, 5, ...` lo stato di gioco successivo è
 completamente determinato per il fatto che l'unico cambiamento è quello di avere due carte e una carta
@@ -28,8 +29,10 @@ se perde la mano.
 Gli stati di gioco sono determinati dalla carta pescata da mazzo e quindi possono esserci n combinazioni
 determinate dal numero di carte nel mazzo più le carte dell'avversario.
 
-Nel caso invece di giocatore di seconda mano lo stato di gioco successivo è determinato dalla carta pescata dal mazzo anche qui con n possibilità. Lo stato di gioco ancora della propria mano successivo
-può essere `s(t+1)` se vince la mano o `s(t+2)` se perde la mano.
+Nel caso invece di giocatore di seconda mano lo stato di gioco successivo è determinato dalla carta pescata
+dal mazzo anche qui con n possibilità.
+Lo stato di gioco ancora della propria mano successivo può essere `s(t+1)` se vince la mano o `s(t+2)`
+se perde la mano.
 
 Abbiamo quindi 4 possibili sequenze:
 
