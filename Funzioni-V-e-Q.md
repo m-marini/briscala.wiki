@@ -8,22 +8,22 @@ con maggior valore di `Q(s, a)`.
 
         a = a' | max Q(s, a'), per ogni a' ammesso in s
 
-Il giocatore che ha la mano sa già quale sarà lo stato sucessivo (carta giocata + turno all'avversario).
-In questo caso possiamo usare gli afterstate e quindi la policy sarà
-quella di valutare il valore degli afterstate e non di `Q(S, a)`
+Il giocatore che ha la mano sa già quale sarà lo stato successivo (carta giocata + turno all'avversario).
+In questo caso possiamo usare gli after-state e quindi la policy sarà
+quella di valutare il valore degli after-state e non di `Q(S, a)`
 
 Gli stati finali dove i giocatori hanno una sola carta da giocare non c'è
-alcuna scelta da fare per cui possiamo ingnorarli considerando solo lo stato
-finale di gioco come afterstate dell'ultima scelta fatta.
+alcuna scelta da fare per cui possiamo ignorarli considerando solo lo stato
+finale di gioco come after-state dell'ultima scelta fatta.
 
-        S(m)	                         = AS(m) per il giocatore a
+        S(m)	                         = AS(m+1) per il giocatore A
         S(m-1, giocatore ? con 1 carta)  = ignorato
         S(m-2, giocatore ? con 1 carta)  = ignorato
         S(m-3, giocatore b con 2 carte, nessuna carta in tavola)
 
 Per stati dove il giocatore è di prima mano (non c'è nessuna carta in tavola)
-lo stato sucessivo è determinato esclusivamente dall'azione giocata e quindi
-possiamo usare lo stato sucessivo come after state:
+lo stato successivo è determinato esclusivamente dall'azione giocata e quindi
+possiamo usare lo stato successivo come after state:
 
         S(m, giocatore a con più di una carta, carta in tavola) = AS(m) per il giocatore b
         S(m-1, giocatore b con più di una carta, nessuna carta in tavola)
