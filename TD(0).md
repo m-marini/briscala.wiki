@@ -28,7 +28,7 @@ Apprendimento
 d V(s(t+1)) = alpha * (R - V(s(t+1)) )
 ```
 
-Giocatore di seconda mano
+## Giocatore di seconda mano
 
 ```
 opposite              player
