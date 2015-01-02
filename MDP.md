@@ -3,7 +3,6 @@
 Il gioco della briscola è un processo a stati finiti.
 Ogni partita inizia con un mazzo mescolato casualmente ma di cui il motore del gioco conosce lo stato.
 
-Descriviamo il processo MDP del gioco della briscola.  
 Si inizia dallo stato `s(1)` mano al giocatore 1 che gioca `a(1)` portando il gioco allo stato `s(2)`.  
 Il giocatore 2 quindi risponde con l'azione `a(2)` portando il gioco allo stato `s(3)`.  
 Il giocatore che ha la mano nello stato `s(3)` dipende dalle azioni `(a(1), a(2))`.  
@@ -30,9 +29,10 @@ Il ritorno della briscola quindi 1 se il giocatore vince e 0 in tutti gli altri 
 
 Gli stati del gioco `s(t)` qui descritti sono ben determinati in quanto rappresentano esattamente
 lo stato delle singole carte e quindi l'evoluzione del gioco.
-Nella valutazione però delle  strategie queste informazioni non sono disponibili ai giocatori che possono
-conoscere solo le proprie carte, la carta di briscola, le carte già giocate e quella giocata dall'avversario
-nel caso di risposta alla giocata avversaria.
+Nella valutazione però delle strategie queste informazioni non sono disponibili ai giocatori che possono
+conoscere solo le proprie carte, la carta di briscola, le carte già giocate e quella giocata
+dall'avversario nel caso di risposta alla giocata avversaria.
+Da parte del giocatore il gioco deve essere descritto quindi come un processo decisionale di Markov ([MDP](http://en.wikipedia.org/wiki/Markov_decision_process)).
 
 Per il giocatore che ha la mano di apertura `s(t), i = 1, 3, 4, 5, ...` lo stato di gioco successivo è
 completamente determinato per il fatto che l'unico cambiamento è quello di avere due carte e una carta
