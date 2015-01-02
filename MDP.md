@@ -1,12 +1,13 @@
 # Briscola MDP
 
-Il gioco della briscola è un processo a stati finiti.
+Il gioco della briscola può essere descritto come un processo a stati finiti.
 Ogni partita inizia con un mazzo mescolato casualmente ma di cui il motore del gioco conosce lo stato.
 
 Si inizia dallo stato `s(1)` mano al giocatore 1 che gioca `a(1)` portando il gioco allo stato `s(2)`.  
 Il giocatore 2 quindi risponde con l'azione `a(2)` portando il gioco allo stato `s(3)`.  
 Il giocatore che ha la mano nello stato `s(3)` dipende dalle azioni `(a(1), a(2))`.  
-La sequenza si ripete fino alla fine del gioco.
+La sequenza si ripete fino alla fine alla giocata dell'ultima carta in mano ai giocatori, in tutto sono
+40 passi di gioco (pari alle carte del mazzo).
 
 Notiamo che le ultime nelle ultime due mani i giocatori sono rimasti con una sola carta e quindi
 hanno solo una possibile scelta e il risultato del gioco è ormai determinato.
