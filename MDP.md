@@ -14,16 +14,16 @@ hanno solo una possibile scelta e il risultato del gioco è ormai determinato.
 
 ## Premi e ritorno aspettato
 
-Ad ogni passo del processo viene dato un premio `r(t), nel caso della briscola corrisponde a 1 per il
-passo finale `t = 40` se il giocatore vince.
+Ad ogni passo del processo viene dato un premio `r(t)`, nel caso della briscola corrisponde a 1 per il
+passo finale `r(40) = 1` se il giocatore vince.
 
 Il ritorno aspettato del processo per un passo invece è la somma scontata dei premi sucessivi quindi:
 ```
 R(t) = sum_i gamma^i R(i+t), i = 0 ... (40 - t)
 ```
-Il coefficiente di sconto dei premi è `gamma`. Nel caso della briscola il processo è finito quindi il
-ritorno aspettato non è scontato e `gamma=1`.
-Il ritorno della briscola quindi 1 se il giocatore vince e 0 in tutti gli altri casi.
+Il coefficiente di sconto dei premi è `gamma`. Il gioco della briscola è un processo finito quindi
+consideriamo il ritorno non scontato (`gamma=1`).
+Il ritorno è quindi 1 se il giocatore vince e 0 in tutti gli altri casi.
 
 
 ## Rappresentazione dello stato secondo i giocatori
