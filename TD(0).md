@@ -1,18 +1,15 @@
 # TD(0)
 
-In generale l'algoritmo TD(0) prevede l'aggiornamento delle funzioni di valore dello stato V(s) e Q(s,a) come segue:
+In generale l'algoritmo TD(0) prevede l'aggiornamento delle funzioni di valore dello stato V(s) e Q(s,a) in base all'errore come segue:
 ```
-V'(s) = V(s) + alpha * (R - V(s))
-Q'(s,a) = Q(s,a) + alpha * (R - Q(s,a))
+VErr(s) = R - V(s)
+QErr(s,a) = R - Q(s,a)
+
+d V(s) = alpha * VErr(s)
+d Q(s,a) = alpha * QErr(s,a)
 ````
-nel differenziale
-
-```
-d V(s) = alpha * (R - V(s))
-d Q(s,a) = alpha * (R - Q(s,a))
-```
-
-Dove `R` e il ritorno aspetto alla fine dell'episodio (ricordiamo che il ritorno non è scontato ed è pari a uno se la partita viene vinta).
+`R` è il ritorno aspettatoo dell'episodio (ricordiamo che il ritorno non è scontato ed è pari a uno se la partita viene vinta).
+`alpha` è il coefficiente di apprendimento.
 
 Nei caso della [[briscola|MDP]] abbiamo le due situazioni:
 
