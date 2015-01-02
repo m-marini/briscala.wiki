@@ -9,6 +9,13 @@ Il giocatore 2 quindi risponde con l'azione `a(2)` portando il gioco allo stato 
 Il giocatore che ha la mano nello stato `s(3)` dipende dalle azioni `(a(1), a(2))`.  
 La sequenza si ripete fino alla fine del gioco.
 
+## Premi e ritorno aspettato
+
+Ad ogni passo del processo viene dato un premio `r(t), nel caso della briscola corrisponde a 1 per il passo finale
+`t = 40` se il giocatore vince.
+
+Il ritorno aspettato del processo per un passo 
+
 Notiamo che le ultime nelle ultime due mani i giocatori sono rimasti con una sola carta e quindi
 hanno solo una possibile scelta e il risultato del gioco è ormai determinato.
 
