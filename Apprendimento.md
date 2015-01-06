@@ -1,26 +1,18 @@
-Apprendimento
-==============
 
-Il ciclo di apprendimento consiste nella generazione di partite applicando una strategia
-`PI` che viene modificata ad ogni iterazione.
+# Apprendimento
 
-        (PI(t+1), s(t+1)) = Apprendimento(PI(t), s(t)) = PI(t) (s(t))
+Lo scopo della fase di apprendimento è quella di creare una nuova rete neurale
+che implementa una strategia di gioco migliore imparando giocando nuove partite.
 
-Se lo stato `s(t+1)` è uno stato finale allora si ripete con un'altra partita.  
-La strategia `PI` e formata dalle funzioni `V(s)`, `Q(s, a)`, dai vettori di eleggibilità
-`Ev` ed `Eq`.  
-Ignoriamo gli stati dove c'è una sola possibile azione, sono gli stati dell'ultima mano.
+Il programma di apprendimento prende una rete neurale in ingresso, i parametri di
+apprendimento e di regolarizzazione e produce ad ogni ciclo una nuova rete.
 
+Il ciclo di apprendimento consiste nella generazione di una partita applicando la strategia
+implementata dalla rete iniziale (strategia applicata da tutti e due i giocatori).
 
-Montecarlo
-----------
+Alla fine della partita si genera una nuova rete applicndo l'algoritmo di apprendimento
+aggiornato con i dati della nuova partita e si calcolano gli indicatori di qualità.
 
-Prendiamo un partita formata da sequenze di stati e azioni.  
-Prendiamo in esame solo gli stati della seconda mano `s(i) i = 2, 4,  ... 20`.
+La nuova rete prodotta viene salvata su file mentre gli indicatori vengono usati per
+monitorare il grado di apprendimento.
 
-Partiamo dalla prima mano `s(1)` mano al giocatore 1. La strategia del giocatore 1 sarà quella di scegliere
-di giocare la carta `a(1)` che porta ad un valore after-state `max V(s')` più alto.  
-Il giocatore 2 poi dovrà rispondere scegliendo il valore di azione maggiore `max Q(s(2), a')`.
-
-Lo stato successivo s(3) dipende dalle carte giocate `(a(1), a(2))` e potranno presentarsi due casi:
-la mano è al giocatore 1 o al giocatore 2.
