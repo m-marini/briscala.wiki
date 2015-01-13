@@ -1,4 +1,3 @@
-
 # Apprendimento
 
 Lo scopo della fase di apprendimento è quella di creare una nuova rete neurale
@@ -23,11 +22,20 @@ generare i grafici di monitoraggio (learning curve, convergence curve, ...).
 Possiamo usare due policy diverse per le strategie di gioco dei due giocatori.
 In questo modo possiamo mettere a confronto due strategie diverse e tenere sempre la migliore.
 
-Avremo quindi una strategia di riferimento e una in apprendimento. Quando la strategia in apprendimento
-è migliore di quella di riferimento questa sostituisce quella di riferimento.
+Avremo quindi una strategia di riferimento `pi_ref` e una in addestramento `pi_t`. Quando la strategia in
+addestramento risulta migliore di quella di riferimento sostituisce quella di riferimento.
 
 L'iterazione generalizzata della strategia (GPI Generalized Policy Iteration) è quindi formata da
 cicli con una fase di apprendimento dove una rete viene addestrata su un campione di partite
 (training set), una fase di valutazione delle due strategie su un altro campione di partite
 (validation set) ed infine una fase di selezione della rete migliore.
 
+La strategia migliore viene selezionata prendendo quella con il numero maggiore di partite vinte
+durante la fase di valutazione.
+
+La strategia in addestramento è basata su un'algoritmo `epsilon`-_greedy_: con probabilità `epsilon`
+viene scelta un'azione casuale) e con probabilità `1 - epsilon` si sceglie l'azione migliore.
+Questo permette sia di esplorare nuove strategie che sfruttare comportamenti virtuosi appresi (exploration vs exploitation).
+
+D'altra parte la strategia di riferimento invece non necessita di esplorare nuove possibilità,
+quindi viene usato un algoritmo _greedy_, selezionando sempre l'azione migliore
