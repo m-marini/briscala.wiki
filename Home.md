@@ -7,3 +7,4 @@ Progetto di studio in scala per il gioco di briscola.
 * [[Algoritmo di apprendimento TD(0)|TD(0)]]
 * [[Algoritmo di apprendimento TD(lambda)|TD(lambda)]]
 * [[Learning curve|Learning-curve]]
+* [[Competizione|Competition]]
