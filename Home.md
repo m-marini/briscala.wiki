@@ -8,3 +8,5 @@ Progetto di studio in scala per il gioco di briscola.
 * [[Algoritmo di apprendimento TD(lambda)|TD(lambda)]]
 * [[Learning curve|Learning-curve]]
 * [[Competizione|Competition]]
+* [[Actors|Actors]]
+
