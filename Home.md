@@ -13,5 +13,5 @@ Progetto di studio in scala per il gioco di briscola.
 ### Bibliografia
 
 * [[Reinforcement Learning (Wikipedia)|http://en.wikipedia.org/wiki/Reinforcement_learning]]
-* [[Reinforcement Learning (1998, by Richard S. Sutton and Andrew G. Barto, MIT Press)|http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html]]
-* [[Introduction to Machine Learning (2009, by Ethem Alpaydin) | http://mitpress.mit.edu/books/introduction-machine-learning]]
+* [[Reinforcement Learning (by Richard S. Sutton and Andrew G. Barto, 1998, MIT Press)|http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html]]
+* [[Introduction to Machine Learning (by Ethem Alpaydin, 2009, MIT Press) | http://mitpress.mit.edu/books/introduction-machine-learning]]
