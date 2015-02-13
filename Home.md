@@ -10,3 +10,8 @@ Progetto di studio in scala per il gioco di briscola.
 * [[Competizione|Competition]]
 * [[Actors|Actors]]
 
+### Bibliografia
+
+* [[Reinforcement Learning (Wikipedia)|http://en.wikipedia.org/wiki/Reinforcement_learning]]
+* [[Reinforcement Learning (1998, by Richard S. Sutton and Andrew G. Barto, MIT Press)|http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html]]
+* [[Introduction to Machine Learning (2009, by Ethem Alpaydin) | http://mitpress.mit.edu/books/introduction-machine-learning]]
